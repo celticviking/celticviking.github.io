@@ -1,7 +1,7 @@
 ---
 layout: single
 title:  "Coming Soon..."
-date:   2021-03-21 15:55:38 -0407
+date:   2026-12-08 16:36:07 -0407
 categories: writing
 tags: books writing writersblock
 author: celticviking
